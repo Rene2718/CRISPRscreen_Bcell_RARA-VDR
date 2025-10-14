@@ -5,7 +5,9 @@ This repository contains a single-cell RNA-seq analysis notebook (`scanpy_exp130
 **_Unlocking Primary Human B Cell Biology with Functional Genomic Screens_**
 
 The work establishes a functional genomics framework in primary human B cells and identifies the RARA/RXRB nuclear receptor complex as a key regulator of plasma cell differentiation. This dataset and notebook focus on the follow-up ligand validation studies using ATRA and Vitamin D.
+
 ---
+
 
 ## 🧬 CRISPR Screening Strategy
 
